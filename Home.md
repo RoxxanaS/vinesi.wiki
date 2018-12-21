@@ -18,6 +18,8 @@ Vinesi is an administrative web application. Its purpose is to assist the end us
 * UC08-[Convert list to PDF] The user can convert a lease, invoice or expense list to a PDF file.
 
 ## Design
+<image, Layering Structure>
+<image, Layering Model>
 
 ## Implementation
 
