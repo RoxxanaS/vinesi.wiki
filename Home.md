@@ -7,16 +7,27 @@ Vinesi is an administrative web application. Its purpose is to assist the end us
 
 <image, use case>
 
-* UC01-[Login to Vinesi] The user can login to the application by entering an e-mail and password.
+* UC01-[Login to Vinesi] The user can login to the application by entering an e-mail and password. The user should be able 
+  to logout once transactions are finished.
 * UC02-[Request new password] The user can request a new password to be sent to his email account. 
-* UC03-[Show overview] The user can get an overview of tenancy schedules, rent payments and invoices. 
-* UC04-[Edit tenancy] The user can edit the tenancy list by creating, updating or deleting tenancy schedules. 
-* UC05-[Calculate payments] The system calculates the payments due for each month based on the tenancy schedules. 
-* UC06-[Edit payments] The user can update the rent payment information. 
-* UC07-[Edit received invoices] The user can add, edit and delete received invoices in the system. 
-* UC08-[Print yearly invoice] The user can have a yearly invoice calculated and printed.
-* UC09-[Calculate tenant expenses] The user can calculate the heating and other expenses for each tenant.
+* UC03-[Show menu] The user can get an overview of tenancy schedules, rent payments, invoices and controlling. 
+* UC04-[Edit Objects] The user can edit leases, invoices and expenses. 
+* UC05-[Create Objects] The user can create new leases, invoice and expenses. 
+* UC06-[Delete Objects] The user can update a lease, invoice or expense file. 
+* UC07-[Monitor payments] The user can control the payments done and outstanding. 
+* UC08-[Convert list to PDF] The user can convert a lease, invoice or expense list to a PDF file.
 
 ## Design
 
 ## Implementation
+
+
+In the first part of the implementation of out project we began to program in a procedural structure. But later on realized an object-oriented form would be of more benefit mostly in regard to data access. There we had to restructure our project all over.
+
+We also chose to add some JavaScript code in our program. This can be seen for example in the function "getInvoiceAmountOfMonth". We selected to proceed thus for reasons of simplicity and efficiency.
+
+A functionality we chose to implement is when for example a new lease is to be created that the user can only chose tenants and properties from a drop down list. This means when the form view is called all the tenants and property are called from the database and inserted in to drop down list from where the user can chose from.
+
+Additionally we decide instead of saving the expiration date of invoices and expenses in the database to have a 30 day count down from their start day. This was less information has to entered into the forms.
+
+A further functionality we added is that the monthly invoices for tenant rents are generated with one like. As well as all the expenses are divided equally to all tenants.
